@@ -6,7 +6,9 @@ import HomePage from './components/home/HomePage.jsx';
 import ShutterScreen from './components/ShutterScreen.jsx';
 import mainLogo from './assets/mainPage.png';
 import OgHome from './components/home/OgHome.jsx';
+import DemoSe from './components/DemoSe.jsx';
 gsap.registerPlugin(useGSAP);
+import MagicBento from '../src/components/CardDate.jsx';
 
 function App() {
   const [isSidebarOpen, setIsSidebarOpen] = useState(false);
@@ -68,7 +70,21 @@ function App() {
     <>
     {/* <ShutterScreen /> */}
     {/* <HomePage /> */}
-    <OgHome />
+    {/* <OgHome /> */}
+    {/* <DemoSe /> */}
+
+<MagicBento 
+  textAutoHide={true}
+  enableStars={true}
+  enableSpotlight={true}
+  enableBorderGlow={true}
+  enableTilt={true}
+  enableMagnetism={true}
+  clickEffect={true}
+  spotlightRadius={300}
+  particleCount={12}
+  glowColor="132, 0, 255"
+/>
     </>
   );
 }
